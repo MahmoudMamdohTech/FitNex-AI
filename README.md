@@ -43,6 +43,10 @@ FitNex is a premium, high-performance static React application designed for pers
 - `src/context`: Authentication and global state management.
 - `src/utils`: Business logic and utility functions.
 
-## 📝 Note on AI Models
+## 📝 Note on AI Models & Mock Services
 
-To keep the repository lightweight, this project utilizes MediaPipe models via Google's CDN. No heavy machine learning binary files are stored in the source code, ensuring fast clones and simple deployments.
+This repository serves as a **functional prototype and high-fidelity mock** of the full FitNex AI platform. 
+
+- **AI Vision**: The current MediaPipe implementation is a test integration used to demonstrate real-time form correction logic. In the full production version, these would be replaced by proprietary high-precision models.
+- **Backend Mocking**: All data operations (Auth, Nutrition, User Profile) are currently mocked using `localStorage` to allow for a zero-server demonstration. This architecture is designed to be easily swapped with a real PHP/Python API in the future.
+- **Lightweight Footprint**: By using CDNs for vision models and mocking the backend, the project remains extremely lightweight and fast to deploy for testing and feedback.
