@@ -1,4 +1,4 @@
-# FitNex — Smart Fitness & Nutrition Dashboard
+# FitNex AI — Smart Fitness & Nutrition Dashboard
 
 FitNex is a premium, high-performance static React application designed for personalized fitness tracking and nutrition planning. 
 
@@ -47,6 +47,5 @@ FitNex is a premium, high-performance static React application designed for pers
 
 This repository serves as a **functional prototype and high-fidelity mock** of the full FitNex AI platform. 
 
-- **AI Vision**: The current MediaPipe implementation is a test integration used to demonstrate real-time form correction logic. In the full production version, these would be replaced by proprietary high-precision models.
 - **Backend Mocking**: All data operations (Auth, Nutrition, User Profile) are currently mocked using `localStorage` to allow for a zero-server demonstration. This architecture is designed to be easily swapped with a real PHP/Python API in the future.
 - **Lightweight Footprint**: By using CDNs for vision models and mocking the backend, the project remains extremely lightweight and fast to deploy for testing and feedback.
